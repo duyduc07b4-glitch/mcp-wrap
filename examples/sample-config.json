@@ -1,0 +1,25 @@
+{
+  "name": "demo-tools",
+  "version": "1.0.0",
+  "timeoutMs": 30000,
+  "tools": [
+    {
+      "name": "echo",
+      "description": "Echo the given text back, unchanged.",
+      "command": "echo",
+      "args": ["{text}"],
+      "arguments": {
+        "text": { "type": "string", "required": true, "description": "Text to echo" }
+      }
+    },
+    {
+      "name": "disk-usage",
+      "description": "Show disk usage for a path (df -h).",
+      "command": "df",
+      "args": ["-h", "{path}"],
+      "arguments": {
+        "path": { "type": "string", "required": false, "default": ".", "description": "Path to inspect" }
+      }
+    }
+  ]
+}
